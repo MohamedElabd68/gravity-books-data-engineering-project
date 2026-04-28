@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "SSAS Final", "SSAS Final\SSAS Final.dwproj", "{28F281E9-9B88-4C46-802F-C0A6F02FE1D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28F281E9-9B88-4C46-802F-C0A6F02FE1D3}.Development|Default.ActiveCfg = Development
+		{28F281E9-9B88-4C46-802F-C0A6F02FE1D3}.Development|Default.Build.0 = Development
+		{28F281E9-9B88-4C46-802F-C0A6F02FE1D3}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB3351F1-3F9B-407B-9838-B1B14128BF20}
+	EndGlobalSection
+EndGlobal
